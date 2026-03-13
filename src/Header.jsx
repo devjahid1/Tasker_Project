@@ -1,0 +1,20 @@
+import TaskerLogo from "./assets/tasker-logo.png"
+const Header = () => {
+    return (
+        <>
+        <nav className="py-6 md:py-8 fixed top-0 w-full !bg-[#191D26] z-50">
+            <div className="container mx-auto flex items-center justify-between gap-x-6">
+                <a href="/">
+                    <img
+                        className="h-15.25 bg-gray-200 rounded-full"
+                        src={TaskerLogo}
+                        alt="Lws"
+                    />
+                </a>
+            </div>
+        </nav>
+</>
+    );
+};
+
+export default Header;
